@@ -1,6 +1,3 @@
-Welcome to the bahmni-proyecto-titulo wiki!
-
-# Máquina Virtual CentOS Linux en VirtualBox
 
 Vamos a crear una máquina virtual CentOS v7.6 utilizando VirtualBox.
 
