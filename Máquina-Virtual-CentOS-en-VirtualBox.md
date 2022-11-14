@@ -53,7 +53,9 @@ Al Iniciar la máquina se abrirá el asistente de instalación de CentOS
 
 ## Configuraciones de sistema CentOS
 
-### Configuración de internet 
+### Configuración de Red
+
+#### En el terminal 
 * para comprobar si hay conexión a internet utilizar el comando `nmcli` en el terminal
 *  `cat /etc/sysconfig/network-scripts/ifcfg-enp0s3`
 * `sudo vi /etc/sysconfig/network-scripts/ifcfg-enp0s3`
@@ -62,3 +64,32 @@ Al Iniciar la máquina se abrirá el asistente de instalación de CentOS
 * Presionar la tecla “esc”, escribir “:wq”. Enter
 * `sudo systemctl restart network.service`
 * `nmcli`
+* `ip a` para conocer el ip de la máquina virtual
+
+####Configuraciones en VirtualBox 
+* Herramientas 
+  * Preferencias 
+    * Detalles de la Red NAT
+      - `Reenvío de puertos` 
+
+
+####Configuraciones en VirtualBox 
+* Herramientas 
+  * Preferencias 
+    * Detalles de la Red NAT
+      - `Reenvío de puertos` 
+
+
+####Configuraciones en VirtualBox 
+* Herramientas 
+  * Preferencias 
+    * Detalles de la Red NAT
+      - `Reenvío de puertos` 
+
+## Configuración en Putty 
+* Host Name (or IP Address) : `Ip de la maquina física`
+* Puerto : `23`
+* Connection type : `SSH`
+* Save 
+* Open
+
