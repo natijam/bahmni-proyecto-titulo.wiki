@@ -1,0 +1,1 @@
+Utilizamos el ssh putty para trabajar con el terminal 
