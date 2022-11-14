@@ -1,9 +1,13 @@
 Welcome to the bahmni-proyecto-titulo wiki!
 
-# Instalar VirtualBox
-Conseguimos el archivo de instalación de VirtualBox desde su pagina oficial www.virtualbox.org. Ejecutar e instalar.
+# Máquina Virtual CentOS Linux en VirtualBox
 
-# Instalar CentOS v7.6
+Vamos a crear una máquina virtual CentOS v7.6 utilizando VirtualBox.
+
+- [VirtualBox](www.virtualbox.org) para Windows Host
+- [CentOS-7-x84_64-DVD-1810.iso](http://ftp.iij.ad.jp/pub/linux/centos-vault/7.6.1810/isos/x86_64/)
+
+## Obtener la imagen
 1. Conseguir el archivo DVD ISO de CentOS v7.6 desde la página oficial www.centos.org
 2. En VirtualBox seleccionar “Nueva”
 3. Asignamos un nombre a la máquina virtual nueva, seleccionar tipo “Linux”, La versión se completa por defecto. Next.
