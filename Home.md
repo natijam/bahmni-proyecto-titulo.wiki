@@ -57,11 +57,11 @@ Al Iniciar la máquina se abrirá el asistente de instalación de CentOS
 ## Configuraciones de sistema CentOS
 
 ### Configuración de internet 
-para comprobar si hay conexión a internet utilizar el comando `nmcli` en el terminal
-`cat /etc/sysconfig/network-scripts/ifcfg-enp0s3`
-`sudo vi /etc/sysconfig/network-scripts/ifcfg-enp0s3`
-`i` para editar el archivo
-Cambiar `ONBOOT:no` a `ONBOOT:yes`
-Presionar la tecla “esc”, escribir “:wq”. Enter
-`sudo systemctl restart network.service`
-`nmcli`
+* para comprobar si hay conexión a internet utilizar el comando `nmcli` en el terminal
+>  `cat /etc/sysconfig/network-scripts/ifcfg-enp0s3`
+>  `sudo vi /etc/sysconfig/network-scripts/ifcfg-enp0s3`
+* `i` para editar el archivo
+* Cambiar `ONBOOT:no` a `ONBOOT:yes`
+* Presionar la tecla “esc”, escribir “:wq”. Enter
+* `sudo systemctl restart network.service`
+* `nmcli`
