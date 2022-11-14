@@ -66,21 +66,7 @@ Al Iniciar la máquina se abrirá el asistente de instalación de CentOS
 * `nmcli`
 * `ip a` para conocer el ip de la máquina virtual
 
-####Configuraciones en VirtualBox 
-* Herramientas 
-  * Preferencias 
-    * Detalles de la Red NAT
-      - `Reenvío de puertos` 
-
-
-####Configuraciones en VirtualBox 
-* Herramientas 
-  * Preferencias 
-    * Detalles de la Red NAT
-      - `Reenvío de puertos` 
-
-
-####Configuraciones en VirtualBox 
+#### Configuraciones en VirtualBox 
 * Herramientas 
   * Preferencias 
     * Detalles de la Red NAT
@@ -90,6 +76,6 @@ Al Iniciar la máquina se abrirá el asistente de instalación de CentOS
 * Host Name (or IP Address) : `Ip de la maquina física`
 * Puerto : `23`
 * Connection type : `SSH`
-* Save 
-* Open
+* `Save` 
+* `Open`
 
