@@ -34,7 +34,7 @@ Seleccionar “Vacío” debajo de “Controlador: IDE”, seleccionar el ícono
   - `CentOS-7-x84_64-DVD-1810.iso`
 
 
-# Configuraciones de instalación de CentOS
+## Configuraciones de instalación de CentOS
 
 Al Iniciar la máquina se abrirá el asistente de instalación de CentOS 
 
@@ -49,7 +49,7 @@ Al Iniciar la máquina se abrirá el asistente de instalación de CentOS
 - Crear usuario y clave. 
   - [ ] Hacer administrador al usuario
 
-# Finalizada la instalación
+## Finalizar instalación
 - `Reiniciar` 
 - License information 
   - Aceptar el acuerdo de la licencia
